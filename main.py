@@ -82,7 +82,7 @@ def flappygame():
             pipeMidPos = pipe['x'] + game_images['pipeimage'][0].get_width()/2
             if pipeMidPos <= playerMidPos < pipeMidPos + 4:
                 your_score += 1
-                print(f"Your your_score is {your_score}")
+                print(f"Your score is {your_score}")
 
         if bird_velocity_y < bird_Max_Vel_Y and not bird_flapped:
             bird_velocity_y += birdAccY
